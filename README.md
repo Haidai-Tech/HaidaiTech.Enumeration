@@ -1,3 +1,8 @@
+## Release Versions
+
+- **2.0.0:** The project was updated to .NET 10
+
+
 # HaidaiTech.Enumeration
 
 Enumeration classes are a powerful alternative to traditional `enum` types in C#. They provide a more flexible and expressive way to represent sets of constant values, especially in complex systems like microservices or applications following Domain-Driven Design (DDD).
