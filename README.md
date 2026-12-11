@@ -1,7 +1,8 @@
 ## Release Versions
 
-- **2.0.0:** The project was updated to .NET 10
+- **11.x** adds a .NET 11 (`net11.0`) build alongside the existing .NET Standard 2.1 (`netstandard2.1`) build. Starting with this release, the NuGet package’s major version identifies the latest .NET version that HaidaiTech.Enumeration explicitly targets.
 
+- **2.0.0:** The project was updated to .NET 10
 
 # HaidaiTech.Enumeration
 
@@ -34,6 +35,7 @@ Enumeration classes address these limitations by providing a more robust and fle
 1. **Additional Properties and Behaviors**:
    - Each value in an enumeration class can have properties and methods associated with it.
    - Example:
+
      ```csharp
      public class OrderStatus : Enumeration
      {
@@ -170,7 +172,7 @@ With this converter in place, your application's payload only needs to include t
 ```json
 {
   "alternativeRoutes": true,
-  "travelMode": "DrivingByCar", 
+  "travelMode": "DrivingByCar",
   "routingPreferences": "TrafficAware"
 }
 ```
@@ -180,10 +182,9 @@ If the converter is not configured as described above, you will need to include 
 ```json
 {
   "alternativeRoutes": true,
-  "travelMode": {"id": 1, "name": "DrivingByCar"}, // unnecessary complexity
-  "routingPreferences": {"id": 1, "name": "TrafficAware"} // unnecessary complexity
+  "travelMode": { "id": 1, "name": "DrivingByCar" }, // unnecessary complexity
+  "routingPreferences": { "id": 1, "name": "TrafficAware" } // unnecessary complexity
 }
 ```
 
-By using the `EnumerationConverter`, you can streamline your payload and improve the readability of your code. 
-
+By using the `EnumerationConverter`, you can streamline your payload and improve the readability of your code.
