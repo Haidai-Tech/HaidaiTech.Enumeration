@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HaidaiTech.Enumeration.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HaidaiTech.Enumeration.Tests/HaidaiTech.Enumeration.Tests.csproj" />
+  </Folder>
+</Solution>
